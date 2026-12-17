@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:14121f,100:2a1b4d&height=200&section=header&text=Ali%20Raza&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Next.js%20%C2%B7%20React%20%C2%B7%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20AI%20Integration&descSize=16&descAlignY=60&descColor=c4b5fd" width="100%" />
 
-**Full Stack Developer** in Lahore, Pakistan. 2.5+ years shipping production web applications at SiliconWhiz. I build products end to end with Next.js, React, Node.js and TypeScript, and I integrate AI (OpenAI, Gemini, Groq) where it does real work.
+**Full Stack Developer** in Lahore, Pakistan. 3 years shipping production web applications at SiliconWhiz. I build products end to end with Next.js, React, Node.js and TypeScript, and I integrate AI (OpenAI, Gemini, Groq) where it does real work.
 
 [Portfolio](https://razatech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/aliraza-fsd/) · [CV](https://razatech.vercel.app/CV/Ali-Raza-CV.pdf) · [ali.raza82258@gmail.com](mailto:ali.raza82258@gmail.com)
 
